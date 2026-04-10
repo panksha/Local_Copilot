@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+requests
+chromadb
+python-dotenv
+sse-starlette
